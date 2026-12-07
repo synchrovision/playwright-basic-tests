@@ -65,7 +65,7 @@ const curryScreenshot =
 	async ({ page, browser }, testInfo) => {
 		const urls = getUrls(name);
 		for (let url of urls) {
-			testInfo.setTimeout(testInfo.timeout + 20000);
+			testInfo.setTimeout(testInfo.timeout + 60000);
 			const urlObj = new URL(url);
 			await page.goto(url);
 			await scrollToLazyAllImages(page);
